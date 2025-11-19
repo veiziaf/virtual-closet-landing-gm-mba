@@ -1,2 +1,3 @@
-Virtual Closet - Landing (local)
-To run: npm install && npm run dev
+# Virtual Closet - Release
+
+A minimal Vite + React project for the Virtual Closet landing page.
